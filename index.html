@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav>
+      <h2 class="logo">Ajay Kumar</h2>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Hi, I'm <span>Ajay Kumar</span></h1>
+      <p>Aspiring Software Engineer & Web Developer</p>
+      <button onclick="scrollToSection('contact')">Hire Me</button>
+    </div>
+    <div class="hero-img">
+      <img src="profileimage.jpg" alt="Profile Picture">
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I am a Computer Science graduate passionate Enthusiastic and detail-oriented MERN Stack Developer with strong expertise in building scalable,
+      responsive, and user-friendly web applications. Skilled in RESTful API design, database integration,
+      and frontend architectures. Proficient in Python and Data Structures & Algorithms with solid problem
+      solving abilities. Adept at both independent and collaborative development.
+    </p>
+  </section>
+
+  <!-- Projects Section -->
+<!-- Projects Section -->
+<section id="projects" class="projects">
+  <h2>My Projects</h2>
+  <div class="project-container">
+    <div class="project-card">
+      <h3>Job Portal Application (React)</h3>
+      <p>A full-featured job portal built using React.js where users can post and apply for jobs.</p>
+    </div>
+    <div class="project-card">
+      <h3>Portfolio Website</h3>
+      <p>This personal portfolio showcasing my skills, projects, and contact information.</p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Ajay Kumar | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
